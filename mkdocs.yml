@@ -1,0 +1,14 @@
+site_name: Kalkulačka dokumentácia
+
+theme: "material" # Môžete zmeniť tému podľa svojich preferencií
+
+plugins: 
+  - mkdocstrings
+
+nav:
+  - Kalkulacka Docs: index.md
+  - tutorials.md
+  - Sprievodca: how-to-guides.md
+  - reference.md
+  - explanation.md
+  
